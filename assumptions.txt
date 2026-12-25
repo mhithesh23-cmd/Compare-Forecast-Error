@@ -1,0 +1,21 @@
+TASK 3: COMPARE FORECAST ERRORS
+
+Data:
+- The included daily demand dataset is simulated for learning and demonstration.
+- It does not represent a real company, customer, or commercial dataset.
+- If Task 2 supplied data is required, replace data/demand_data.csv with that
+  licensed/supplied CSV, keeping the columns named date and demand.
+
+Decisions:
+- Sort observations chronologically by date.
+- Use the first 80% of observations for training/history and the final 20%
+  as a holdout validation period.
+- Compare Naive, 7-day Moving Average, and 7-day Seasonal Naive forecasts.
+- Use MAE and RMSE; lower values indicate smaller forecast errors.
+
+Limitations:
+- The simulated data may not represent real demand patterns.
+- The simple methods do not model holidays, promotions, stockouts, or sudden
+  changes in demand.
+- Results depend on the dataset and validation period; the lowest error here
+  does not guarantee the best performance in future real-world data.
